@@ -1,0 +1,805 @@
+{
+  "browser": "144.0.7559.96",
+  "loading": "DOM injection of exact single-file artifact; managed Chromium blocks file and loopback navigation",
+  "persistence": "Storage adapter used for persistence branches; separate unavailable/corrupt-storage tests; actual file-origin persistence not verified",
+  "export_test": "Blob payloads checked; native save dialogs were not automated",
+  "total": 198,
+  "passed": 198,
+  "failed": 0,
+  "javascript_errors": [],
+  "network_requests": [],
+  "results": [
+    {
+      "test": "Content: 46 lessons / 230 explained quiz items",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m00a",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m01a",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m01b",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m02a",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m02b",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m03a",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m03b",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m04a",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m04b",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m05a",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m05b",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m05c",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m05d",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m06a",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m06b",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m07a",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m07b",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m08a",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m08b",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m08c",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m09a",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m09b",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m09c",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m10a",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m10b",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m10c",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m11a",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m11b",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m12a",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m12b",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m12c",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m13a",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m13b",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m14a",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m14b",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m14c",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m15a",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m15b",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m16a",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m16b",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m17a",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m17b",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m18a",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m18b",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m19a",
+      "passed": true
+    },
+    {
+      "test": "Lesson structure m19b",
+      "passed": true
+    },
+    {
+      "test": "Route and labels home",
+      "passed": true
+    },
+    {
+      "test": "Route and labels course",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools",
+      "passed": true
+    },
+    {
+      "test": "Route and labels glossary",
+      "passed": true
+    },
+    {
+      "test": "Route and labels resources",
+      "passed": true
+    },
+    {
+      "test": "Route and labels grownups",
+      "passed": true
+    },
+    {
+      "test": "Route and labels privacy",
+      "passed": true
+    },
+    {
+      "test": "Route and labels projects",
+      "passed": true
+    },
+    {
+      "test": "Route and labels certificate",
+      "passed": true
+    },
+    {
+      "test": "Route and labels module/0",
+      "passed": true
+    },
+    {
+      "test": "Route and labels module/1",
+      "passed": true
+    },
+    {
+      "test": "Route and labels module/2",
+      "passed": true
+    },
+    {
+      "test": "Route and labels module/3",
+      "passed": true
+    },
+    {
+      "test": "Route and labels module/4",
+      "passed": true
+    },
+    {
+      "test": "Route and labels module/5",
+      "passed": true
+    },
+    {
+      "test": "Route and labels module/6",
+      "passed": true
+    },
+    {
+      "test": "Route and labels module/7",
+      "passed": true
+    },
+    {
+      "test": "Route and labels module/8",
+      "passed": true
+    },
+    {
+      "test": "Route and labels module/9",
+      "passed": true
+    },
+    {
+      "test": "Route and labels module/10",
+      "passed": true
+    },
+    {
+      "test": "Route and labels module/11",
+      "passed": true
+    },
+    {
+      "test": "Route and labels module/12",
+      "passed": true
+    },
+    {
+      "test": "Route and labels module/13",
+      "passed": true
+    },
+    {
+      "test": "Route and labels module/14",
+      "passed": true
+    },
+    {
+      "test": "Route and labels module/15",
+      "passed": true
+    },
+    {
+      "test": "Route and labels module/16",
+      "passed": true
+    },
+    {
+      "test": "Route and labels module/17",
+      "passed": true
+    },
+    {
+      "test": "Route and labels module/18",
+      "passed": true
+    },
+    {
+      "test": "Route and labels module/19",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m00a",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m01a",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m01b",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m02a",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m02b",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m03a",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m03b",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m04a",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m04b",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m05a",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m05b",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m05c",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m05d",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m06a",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m06b",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m07a",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m07b",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m08a",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m08b",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m08c",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m09a",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m09b",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m09c",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m10a",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m10b",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m10c",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m11a",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m11b",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m12a",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m12b",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m12c",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m13a",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m13b",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m14a",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m14b",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m14c",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m15a",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m15b",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m16a",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m16b",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m17a",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m17b",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m18a",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m18b",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m19a",
+      "passed": true
+    },
+    {
+      "test": "Route and labels lesson/m19b",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools/welcome",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools/research",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools/observe",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools/question",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools/keywords",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools/source",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools/notes",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools/plan",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools/methods",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools/variables",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools/ethics",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools/data",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools/chart",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools/conclusion",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools/report",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools/citation",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools/review",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools/present",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools/project",
+      "passed": true
+    },
+    {
+      "test": "Route and labels tools/ai",
+      "passed": true
+    },
+    {
+      "test": "Route and labels project/bridges",
+      "passed": true
+    },
+    {
+      "test": "Route and labels project/planes",
+      "passed": true
+    },
+    {
+      "test": "Route and labels project/ice",
+      "passed": true
+    },
+    {
+      "test": "Route and labels project/paper",
+      "passed": true
+    },
+    {
+      "test": "Route and labels project/plant",
+      "passed": true
+    },
+    {
+      "test": "Fictional name selection persists in storage adapter",
+      "passed": true
+    },
+    {
+      "test": "Quiz feedback and lesson completion",
+      "passed": true
+    },
+    {
+      "test": "Question builder dependent choices and plan copy",
+      "passed": true
+    },
+    {
+      "test": "Offline keyword builder",
+      "passed": true
+    },
+    {
+      "test": "Source feedback explains evidence and uncertainty",
+      "passed": true
+    },
+    {
+      "test": "Note creation, export, deletion, and escaped HTML",
+      "passed": true
+    },
+    {
+      "test": "Four-step plan and complete text/HTML exports",
+      "passed": true
+    },
+    {
+      "test": "Method suggestions and adult-review caution",
+      "passed": true
+    },
+    {
+      "test": "Variable sorting and fair-test comparison",
+      "passed": true
+    },
+    {
+      "test": "Data table, missing-value guard, CSV safety, rows, and chart transfer",
+      "passed": true
+    },
+    {
+      "test": "Bar statistics known values",
+      "passed": true
+    },
+    {
+      "test": "Mean, median, mode, range verified against hand-worked example",
+      "passed": true
+    },
+    {
+      "test": "All-zero bars",
+      "passed": true
+    },
+    {
+      "test": "Empty chart rejected",
+      "passed": true
+    },
+    {
+      "test": "Missing value rejected",
+      "passed": true
+    },
+    {
+      "test": "Infinity rejected",
+      "passed": true
+    },
+    {
+      "test": "Negative value rejected",
+      "passed": true
+    },
+    {
+      "test": "Duplicate labels rejected",
+      "passed": true
+    },
+    {
+      "test": "Excess rows rejected",
+      "passed": true
+    },
+    {
+      "test": "Valid time line",
+      "passed": true
+    },
+    {
+      "test": "Valid ISO dates",
+      "passed": true
+    },
+    {
+      "test": "Irregular time gaps rejected",
+      "passed": true
+    },
+    {
+      "test": "Line rejects categorical labeling",
+      "passed": true
+    },
+    {
+      "test": "One-point line rejected",
+      "passed": true
+    },
+    {
+      "test": "Valid pictograph",
+      "passed": true
+    },
+    {
+      "test": "Fraction pictograph rejected",
+      "passed": true
+    },
+    {
+      "test": "Valid pie parts",
+      "passed": true
+    },
+    {
+      "test": "Zero-total pie rejected",
+      "passed": true
+    },
+    {
+      "test": "Pie without whole rejected",
+      "passed": true
+    },
+    {
+      "test": "Export chart preparation",
+      "passed": true
+    },
+    {
+      "test": "SVG export retains accessible description",
+      "passed": true
+    },
+    {
+      "test": "Report stays blank until written; coverage and escaped exports",
+      "passed": true
+    },
+    {
+      "test": "Citation puzzle, real-source confirmation, safe URL/date checks, and report copy",
+      "passed": true
+    },
+    {
+      "test": "Revision comparison does not falsely grade meaning",
+      "passed": true
+    },
+    {
+      "test": "Optional timer start/pause/reset and poster export",
+      "passed": true
+    },
+    {
+      "test": "Honest AI-use statement transfers unchanged",
+      "passed": true
+    },
+    {
+      "test": "Project change resets self-reports and incomplete certificate stays gated",
+      "passed": true
+    },
+    {
+      "test": "Backup payload, local import, invalid file, and confirmed reset",
+      "passed": true
+    },
+    {
+      "test": "Completed certificate contains exact title and limitations",
+      "passed": true
+    },
+    {
+      "test": "Fresh-page restoration from persisted state adapter",
+      "passed": true
+    },
+    {
+      "test": "Dark mode, 200% text, reduced-motion and manual diagram controls",
+      "passed": true
+    },
+    {
+      "test": "Responsive routes at 390px",
+      "passed": true
+    },
+    {
+      "test": "Responsive routes at 768px",
+      "passed": true
+    },
+    {
+      "test": "Responsive routes at 1440px",
+      "passed": true
+    },
+    {
+      "test": "Keyboard skip and toggle operation",
+      "passed": true
+    },
+    {
+      "test": "Unavailable storage still permits tools and backup export",
+      "passed": true
+    },
+    {
+      "test": "Malformed saved state produces a recovery warning, not a crash",
+      "passed": true
+    },
+    {
+      "test": "Lesson and glossary search",
+      "passed": true
+    },
+    {
+      "test": "Print copies preserve full textarea text",
+      "passed": true
+    },
+    {
+      "test": "No uncaught JavaScript errors",
+      "passed": true
+    },
+    {
+      "test": "No automatic network requests during course interactions",
+      "passed": true
+    }
+  ]
+}

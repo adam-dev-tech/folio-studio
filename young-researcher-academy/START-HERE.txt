@@ -1,0 +1,21 @@
+YOUNG RESEARCHER ACADEMY - START HERE
+
+1. Open Young-Researcher-Academy.html in a modern browser.
+   This one file contains the whole interactive course.
+
+2. Or open index.html after extracting the ZIP.
+   Keep its HTML, CSS, and JavaScript files together.
+
+No installation, server, account, or internet connection is required by the course.
+A browser preview may not run scripts; open the saved HTML file in a browser.
+Managed devices may restrict local HTML. Ask a trusted adult or administrator.
+
+Start with the Welcome lesson. Read the grown-up guide before practical work.
+Use only a fictional name. Do not enter private information.
+Export local backups regularly. Saving for local files varies across browsers.
+
+The source folder includes the complete 46-lesson reading guide, teacher guide,
+resource list, quiz answer key, printable workbook, and honest QA report.
+PRINTABLES.html opens and prints separately without scripts.
+
+The certificate is course completion only, not a degree or professional credential.
